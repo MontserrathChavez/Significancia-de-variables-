@@ -1,10 +1,11 @@
 # Significancia-de-variables-
 En este trabajo, se observa si hay relación el sexo y los problemas sociales, por ejemplo, las mujeres por cuales son los problemas que muestran mas preocupación, de la misma forma con los hombres.
 
-##Problemas sociales y significancia
+## Problemas sociales y significancia
+
 [base_datos_problemas_sociales.xlsx](https://github.com/user-attachments/files/27491046/base_datos_problemas_sociales.xlsx)
 
-##Ejecución
+## Ejecución
 
 list.files()
 library(readxl)
@@ -26,7 +27,7 @@ prop_col <- prop.table(tab, 2) * 100
 prop_col_df <- as.data.frame.matrix(round(prop_col, 1))
 prop_col_df
 
-##Resultados
+## Resultados
 
 
 > list.files()
@@ -96,3 +97,4 @@ Mujer                 14    8.8   17.5           8.8         7           8.8    
 Hombre              27.3   28.6   23.1          37.5        60          58.3          50  44.4                 40       62.5
 Mujer               72.7   71.4   76.9          62.5        40          41.7          50  55.6                 60       37.5
 
+## Esto nos muestra que no hay una relación, entonces se  puede considerar una hipotesis nula. En la tabla de filas nos muesta que los hombres registran mayor preocupación en la falta de agua, mientras que las mujeres muestran preocupación en la basura. Por ultimo, en la tabla de columnas las mujeres tienden a tener más preocupacion que los hombres, sin embargo, en el caso de la inseguridad se muestra un 50/50.
