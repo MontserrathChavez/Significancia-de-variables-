@@ -97,4 +97,4 @@ Mujer                 14    8.8   17.5           8.8         7           8.8    
 Hombre              27.3   28.6   23.1          37.5        60          58.3          50  44.4                 40       62.5
 Mujer               72.7   71.4   76.9          62.5        40          41.7          50  55.6                 60       37.5
 
-## Esto nos muestra que no hay una relación, entonces se  puede considerar una hipotesis nula. En la tabla de filas nos muesta que los hombres registran mayor preocupación en la falta de agua, mientras que las mujeres muestran preocupación en la basura. Por ultimo, en la tabla de columnas las mujeres tienden a tener más preocupacion que los hombres, sin embargo, en el caso de la inseguridad se muestra un 50/50.
+#### Esto nos muestra que no hay una relación, entonces se  puede considerar una hipotesis nula. En la tabla de filas nos muesta que los hombres registran mayor preocupación en la falta de agua, mientras que las mujeres muestran preocupación en la basura. Por ultimo, en la tabla de columnas las mujeres tienden a tener más preocupacion que los hombres, sin embargo, en el caso de la inseguridad se muestra un 50/50.
